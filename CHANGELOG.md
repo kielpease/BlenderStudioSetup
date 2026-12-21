@@ -2,6 +2,26 @@
 
 ## Unreleased
 
+- Published all six approved versioned release assets, verified public download checksums, and updated the local catalog with actual URLs, release dates, and published status. Catalog and documentation are included in this publication commit.
+- Created the authorized BlenderToolbar 1.0.11 versioned release; paused remaining publication when anonymous verification revealed the central repository is private. Catalog remains draft.
+- Prepared six local versioned release drafts and recorded optional Toolbar integrations and RenderView PRO dependency fallback behavior from static inspection.
+- Matched all 35 RenderView PRO 0.0.71 packaged files to GitHub revision `120e63829564d82d05ade347f1d19cd599110aa6` and recorded its source revision.
+- Matched packaged text contents to source revisions for five add-ons and recorded those revisions; documented remaining RenderView PRO and dependency review work.
+- Verified public stable ZIP downloads for Material Browser, Object Renamer, and Parametric Primitives against catalog checksums after repository visibility changes.
+- Collected current package source URLs and GitHub release availability in `docs/package_urls.md`; central download URLs remain unresolved pending publication.
+- Filled all six draft catalog release notes from source documentation and recorded existing stable approvals and source history anchors without guessing build revisions.
+- Recorded all six package test dates as "date not recorded" at the owner's direction.
+- Recorded Windows 11 as the owner-tested platform without adding an operating-system requirement.
+- Recorded owner-confirmed exact-ZIP testing and stable approval for Parametric Primitives 0.1.23 and RenderView PRO 0.0.71 on Blender 5.2.5 LTS build `5f2fd03c4701`; platform and test date remain unconfirmed.
+- Validated all six staged catalog packages and recorded source-reported testing evidence and remaining release gates in `docs/release_readiness.md`.
+- Recovered and validated Parametric Primitives 0.1.23 from local stable, completing staging for all six current catalog entries.
+- Updated Object Renamer 0.1.17's draft catalog checksum to the owner-selected staged source-stable ZIP.
+- Updated the draft Material Browser catalog entry to the owner-selected staged 0.1.8 ZIP and its verified checksum.
+- Recovered RenderView PRO 0.0.71 from GitHub stable and validated it against the existing catalog.
+- Recovered Spline 1.2.4 from Blender Extensions and validated it against the catalog checksum and package metadata.
+- Staged available alternate source stable packages at the owner's request without changing the approved draft catalog.
+- Recorded missing staging ZIPs as a release blocker and reconfirmed discrepancies with available source stable packages.
+- Recovered and validated the manifest-pinned BlenderToolbar 1.0.11 staging ZIP; five selected packages remain unavailable.
 - Reframed BlenderStudioSetup as a manual stable add-on distribution repository.
 - Added a draft stable manifest for the owner-selected ZIPs.
 - Added release, installation, and BlenderToolbar integration documentation.

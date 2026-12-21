@@ -6,11 +6,11 @@ Installations and updates are manual. There is no custom Blender distribution or
 
 ## Stable catalog
 
-The current release catalog is [manifest.json](manifest.json). Its status is `draft` until package provenance and release assets are complete. The ZIPs in `addons/` are local staging copies and are ignored by Git. The approved studio packages are the exact files listed in the manifest; source repositories remain authoritative for their code.
+The current release catalog is [manifest.json](manifest.json). All six selected packages now have published versioned release assets and verified download checksums; the local catalog records their URLs. The ZIPs in `addons/` are local staging copies and are ignored by Git. The approved studio packages are the exact files listed in the manifest; source repositories remain authoritative for their code.
 
 ## Install and update
 
-Use Blender's **Edit → Preferences → Add-ons** or **Get Extensions → Install from Disk**, as appropriate for the package type. Select the approved ZIP from its GitHub Release asset. Review compatibility and dependencies first. BlenderStudioSetup does not install or update add-ons automatically.
+Use Blender's **Edit > Preferences > Add-ons** or **Get Extensions > Install from Disk**, as appropriate for the package type. Select the approved ZIP from its GitHub Release asset. Review compatibility and dependencies first. BlenderStudioSetup does not install or update add-ons automatically.
 
 See [installation instructions](docs/installation.md), [release procedure](docs/release_procedure.md), and [release policy](RELEASE_POLICY.md).
 

@@ -6,6 +6,14 @@ Central distribution of manually installed, owner-approved stable Blender add-on
 
 ## Decisions
 
+- All six versioned releases are now published publicly. Every downloaded asset matched the catalog SHA-256. Local manifest status is `published` with actual asset URLs and central release dates; the catalog and release records are included in this publication commit. See `docs/published_releases.json`. Earlier draft and partial-publication notes below are historical.
+- Publication was authorized. Created `blender-toolbar-v1.0.11` with the exact staged Toolbar ZIP, but anonymous download verification returned 404 because BlenderStudioSetup is private. Stopped before creating the other five releases or updating catalog URLs/status. The existing pilot release was untouched. Resolve distribution visibility before resuming; do not recreate or replace the Toolbar asset.
+- Six versioned release drafts are prepared in `docs/release_drafts/`, with matching source revisions and static dependency review recorded. Next milestone is owner review and separate authorization for publication; no tags or releases have been created.
+- At the owner's direction, all six package test dates are recorded as "date not recorded". Source promotion dates and Blender build dates remain separate evidence, not substitutes for test dates.
+- The owner confirms all testing was on Windows 11. This is testing evidence, not an operating-system requirement. See release readiness for exact-package testing details and remaining unknown dates.
+- Recovered Parametric Primitives 0.1.23 from the updated local source stable directory into ignored staging. Its SHA-256 matches the existing catalog and source checksum record, and release package validation passed. All six current catalog entries now have matching staged ZIPs; older staging alternatives remain available. Historical discrepancy notes below describe earlier checks, not current staging. Exact source revisions and manual testing records still require completion.
+- The owner selected the staged source-stable Object Renamer 0.1.17 ZIP for the draft catalog, with SHA-256 `d3af171a8b44a034804e3be8dbfe032669f9efe1285ba75b2897aff609ce4370`. This resolves its catalog checksum discrepancy; exact manual testing details for these bytes and source revision remain unresolved.
+- The owner selected staged Material Browser 0.1.8 for the draft catalog, replacing 0.1.7. Its source stable checksum is recorded; exact manual test details and source revision remain unresolved.
 - GitHub Releases are the planned host for immutable versioned ZIP assets.
 - The root `manifest.json` is the central stable catalog and is currently a draft.
 - The exact ZIPs in the local `addons/` staging folder are owner-selected for the catalog. They are Git-ignored and have not been published as BlenderStudioSetup release assets.
@@ -21,7 +29,7 @@ Central distribution of manually installed, owner-approved stable Blender add-on
 
 ## Outstanding
 
-- Resolve differences between selected ZIPs and source-repository stable records for Material Browser, Parametric Primitives, RenderView PRO, and Object Renamer.
+- Staging/catalog discrepancies are resolved for all six selected ZIPs. Complete the remaining provenance and testing gates in [release readiness](docs/release_readiness.md).
 - Confirm exact source commits/tags, release dates, and release notes for the selected ZIPs.
 - Confirm the BlenderToolbar legacy Render Controls fallback's intended lifecycle; the inspected source routes its Render Settings action to RenderView PRO but retains a fallback implementation.
 - Publish versioned GitHub Release assets only after the release metadata is complete and the owner authorizes publication.
@@ -29,6 +37,7 @@ Central distribution of manually installed, owner-approved stable Blender add-on
 
 ## Known limitations
 
+- All six selected catalog ZIPs are staged and passed package validation. Older alternate ZIPs remain in ignored staging. See [release readiness](docs/release_readiness.md) for source-reported testing and unresolved provenance.
 - `manifest.json` has no central download URLs yet and remains `draft`.
 - All ZIP files in `addons/` are ignored by Git and serve only as local staging copies.
 - `config/toolbar/layout.json` remains as an ignored future configuration item and is outside the active distribution scope.
@@ -36,4 +45,4 @@ Central distribution of manually installed, owner-approved stable Blender add-on
 
 ## Next milestone
 
-Resolve the source-version/checksum discrepancies and complete release metadata, then validate the manifest and package ZIPs. Ask for separate authorization before publishing any release.
+Complete the provenance, dependency review, release notes, and exact-package testing records in docs/release_readiness.md, then prepare versioned release assets for separate publication authorization.
