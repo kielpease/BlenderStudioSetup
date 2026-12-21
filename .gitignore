@@ -1,5 +1,6 @@
 /inventory/
 /.local/
+/config/toolbar/
 /.codex/
 /.env
 /.env.*

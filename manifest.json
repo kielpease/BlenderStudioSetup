@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "status": "draft",
+  "repository": "https://github.com/kielpease/BlenderStudioSetup",
+  "addons": [
+    {
+      "id": "blender_toolbar",
+      "name": "BlenderToolbar",
+      "stable_version": "1.0.11",
+      "blender_compatibility": { "minimum": "5.2.0", "maximum": null },
+      "package": {
+        "filename": "BlenderToolbar-1.0.11.zip",
+        "download_url": null,
+        "sha256": "dfbeb4f2d9f5d0f291e443e3bfa7d571b703332a3949616211178f142cea732d"
+      },
+      "source_repository": "https://github.com/kielpease/BlenderToolbar",
+      "source_revision": null,
+      "release_date": null,
+      "dependencies": { "required": [], "optional": [] },
+      "release_notes": null,
+      "known_limitations": [],
+      "approval": { "owner_approved": true, "manual_testing": "owner-reported tested and working in current setup" }
+    },
+    {
+      "id": "spline_maker",
+      "name": "Spline",
+      "stable_version": "1.2.4",
+      "blender_compatibility": { "minimum": "5.2.4", "maximum": null },
+      "package": {
+        "filename": "spline-1.2.4.zip",
+        "download_url": null,
+        "sha256": "4aeee2fbf8e0830827535252c8d330ec8aafaae8bdc1f1959a1b4d7f4bfe32ba"
+      },
+      "source_repository": "https://github.com/kielpease/BlenderSpline",
+      "source_revision": null,
+      "release_date": null,
+      "dependencies": { "required": [], "optional": [] },
+      "release_notes": null,
+      "known_limitations": [],
+      "approval": { "owner_approved": true, "manual_testing": "owner-reported tested and working in current setup" }
+    },
+    {
+      "id": "blender_material_browser",
+      "name": "Scene Materials",
+      "stable_version": "0.1.7",
+      "blender_compatibility": { "minimum": "5.2.0", "maximum": null },
+      "package": {
+        "filename": "blender_material_browser-0.1.7.zip",
+        "download_url": null,
+        "sha256": "8ad8657f497bd06fd22319b6584b4d4db762868d035c0c1f4fba4f90cb20106e"
+      },
+      "source_repository": "https://github.com/kielpease/BlenderMaterialBrowser",
+      "source_revision": null,
+      "release_date": null,
+      "dependencies": { "required": [], "optional": [] },
+      "release_notes": null,
+      "known_limitations": ["Package metadata still labels this build a development prototype.", "The source stable manifest lists version 0.1.8; the owner selected this exact local 0.1.7 ZIP for the studio catalog."] ,
+      "approval": { "owner_approved": true, "manual_testing": "owner-reported tested and working in current setup" }
+    },
+    {
+      "id": "blender_object_renamer",
+      "name": "Blender Object Renamer",
+      "stable_version": "0.1.17",
+      "blender_compatibility": { "minimum": "5.2.0", "maximum": null },
+      "package": {
+        "filename": "blender_object_renamer-0.1.17.zip",
+        "download_url": null,
+        "sha256": "1d76cfa7e72ad2cf6d013373b68d8f257784609685195881f0b4bf3b6971efc9"
+      },
+      "source_repository": "https://github.com/kielpease/BlenderObjectRenamer",
+      "source_revision": null,
+      "release_date": null,
+      "dependencies": { "required": [], "optional": [] },
+      "release_notes": null,
+      "known_limitations": ["Package metadata still labels this build a development prototype.", "The source stable manifest lists a different SHA-256 for version 0.1.17; this entry pins the owner's exact local ZIP."] ,
+      "approval": { "owner_approved": true, "manual_testing": "owner-reported tested and working in current setup" }
+    },
+    {
+      "id": "blender_parametric_primitives",
+      "name": "Parametric Primitives",
+      "stable_version": "0.1.23",
+      "blender_compatibility": { "minimum": "5.2.4", "maximum": null },
+      "package": {
+        "filename": "blender_parametric_primitives-0.1.23.zip",
+        "download_url": null,
+        "sha256": "64beec01705a7c1d4f339ad30ba91fa4de1123c7735c8b3ebb56c39fc4ec8b66"
+      },
+      "source_repository": "https://github.com/kielpease/BlenderParametricPrimitives",
+      "source_revision": null,
+      "release_date": null,
+      "dependencies": { "required": [], "optional": [] },
+      "release_notes": null,
+      "known_limitations": ["The source stable manifest lists version 0.1.18; the owner selected this exact local 0.1.23 ZIP for the studio catalog."],
+      "approval": { "owner_approved": true, "manual_testing": "owner-reported tested and working in current setup" }
+    },
+    {
+      "id": "renderview_pro",
+      "name": "RenderView PRO",
+      "stable_version": "0.0.71",
+      "blender_compatibility": { "minimum": "5.2.0", "maximum": null },
+      "package": {
+        "filename": "renderview_pro-0.0.71.zip",
+        "download_url": null,
+        "sha256": "0b9a942d4a80dd2d864e899d71e6836593dda2f6cf864153e47741fc72b2492e"
+      },
+      "source_repository": "https://github.com/kielpease/RenderViewPRO",
+      "source_revision": null,
+      "release_date": null,
+      "dependencies": { "required": [], "optional": [] },
+      "release_notes": null,
+      "known_limitations": ["The source stable manifest lists version 0.0.69; the owner selected this exact local 0.0.71 ZIP for the studio catalog."] ,
+      "approval": { "owner_approved": true, "manual_testing": "owner-reported tested and working in current setup" }
+    }
+  ]
+}
