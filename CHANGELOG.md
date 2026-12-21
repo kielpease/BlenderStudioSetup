@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Published owner-approved Object Renamer 0.1.18, verified its public asset checksum, and updated only its catalog entry. Version 0.1.17 remains available for rollback; see `docs/object_renamer_0.1.18_release.md`.
 - Published all six approved versioned release assets, verified public download checksums, and updated the local catalog with actual URLs, release dates, and published status. Catalog and documentation are included in this publication commit.
 - Created the authorized BlenderToolbar 1.0.11 versioned release; paused remaining publication when anonymous verification revealed the central repository is private. Catalog remains draft.
 - Prepared six local versioned release drafts and recorded optional Toolbar integrations and RenderView PRO dependency fallback behavior from static inspection.

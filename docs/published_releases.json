@@ -1,38 +1,49 @@
 ﻿[
     {
-        "id":  "blender_toolbar",
-        "url":  "https://github.com/kielpease/BlenderStudioSetup/releases/download/blender-toolbar-v1.0.11/BlenderToolbar-1.0.11.zip",
-        "release":  "https://github.com/kielpease/BlenderStudioSetup/releases/tag/blender-toolbar-v1.0.11",
-        "published_at":  "2026-12-21T19:55:16Z"
-    },
-    {
-        "id":  "spline_maker",
-        "url":  "https://github.com/kielpease/BlenderStudioSetup/releases/download/spline-maker-v1.2.4/spline-1.2.4.zip",
-        "release":  "https://github.com/kielpease/BlenderStudioSetup/releases/tag/spline-maker-v1.2.4",
-        "published_at":  "2026-12-21T20:04:02Z"
-    },
-    {
-        "id":  "blender_material_browser",
-        "url":  "https://github.com/kielpease/BlenderStudioSetup/releases/download/blender-material-browser-v0.1.8/blender_material_browser-0.1.8.zip",
-        "release":  "https://github.com/kielpease/BlenderStudioSetup/releases/tag/blender-material-browser-v0.1.8",
-        "published_at":  "2026-12-21T20:04:38Z"
+        "value":  [
+                      {
+                          "id":  "blender_toolbar",
+                          "url":  "https://github.com/kielpease/BlenderStudioSetup/releases/download/blender-toolbar-v1.0.11/BlenderToolbar-1.0.11.zip",
+                          "release":  "https://github.com/kielpease/BlenderStudioSetup/releases/tag/blender-toolbar-v1.0.11",
+                          "published_at":  "2026-12-21T19:55:16Z"
+                      },
+                      {
+                          "id":  "spline_maker",
+                          "url":  "https://github.com/kielpease/BlenderStudioSetup/releases/download/spline-maker-v1.2.4/spline-1.2.4.zip",
+                          "release":  "https://github.com/kielpease/BlenderStudioSetup/releases/tag/spline-maker-v1.2.4",
+                          "published_at":  "2026-12-21T20:04:02Z"
+                      },
+                      {
+                          "id":  "blender_material_browser",
+                          "url":  "https://github.com/kielpease/BlenderStudioSetup/releases/download/blender-material-browser-v0.1.8/blender_material_browser-0.1.8.zip",
+                          "release":  "https://github.com/kielpease/BlenderStudioSetup/releases/tag/blender-material-browser-v0.1.8",
+                          "published_at":  "2026-12-21T20:04:38Z"
+                      },
+                      {
+                          "id":  "blender_object_renamer",
+                          "url":  "https://github.com/kielpease/BlenderStudioSetup/releases/download/blender-object-renamer-v0.1.17/blender_object_renamer-0.1.17.zip",
+                          "release":  "https://github.com/kielpease/BlenderStudioSetup/releases/tag/blender-object-renamer-v0.1.17",
+                          "published_at":  "2026-12-21T20:04:41Z"
+                      },
+                      {
+                          "id":  "blender_parametric_primitives",
+                          "url":  "https://github.com/kielpease/BlenderStudioSetup/releases/download/blender-parametric-primitives-v0.1.23/blender_parametric_primitives-0.1.23.zip",
+                          "release":  "https://github.com/kielpease/BlenderStudioSetup/releases/tag/blender-parametric-primitives-v0.1.23",
+                          "published_at":  "2026-12-21T20:04:44Z"
+                      },
+                      {
+                          "id":  "renderview_pro",
+                          "url":  "https://github.com/kielpease/BlenderStudioSetup/releases/download/renderview-pro-v0.0.71/renderview_pro-0.0.71.zip",
+                          "release":  "https://github.com/kielpease/BlenderStudioSetup/releases/tag/renderview-pro-v0.0.71",
+                          "published_at":  "2026-12-21T20:04:46Z"
+                      }
+                  ],
+        "Count":  6
     },
     {
         "id":  "blender_object_renamer",
-        "url":  "https://github.com/kielpease/BlenderStudioSetup/releases/download/blender-object-renamer-v0.1.17/blender_object_renamer-0.1.17.zip",
-        "release":  "https://github.com/kielpease/BlenderStudioSetup/releases/tag/blender-object-renamer-v0.1.17",
-        "published_at":  "2026-12-21T20:04:41Z"
-    },
-    {
-        "id":  "blender_parametric_primitives",
-        "url":  "https://github.com/kielpease/BlenderStudioSetup/releases/download/blender-parametric-primitives-v0.1.23/blender_parametric_primitives-0.1.23.zip",
-        "release":  "https://github.com/kielpease/BlenderStudioSetup/releases/tag/blender-parametric-primitives-v0.1.23",
-        "published_at":  "2026-12-21T20:04:44Z"
-    },
-    {
-        "id":  "renderview_pro",
-        "url":  "https://github.com/kielpease/BlenderStudioSetup/releases/download/renderview-pro-v0.0.71/renderview_pro-0.0.71.zip",
-        "release":  "https://github.com/kielpease/BlenderStudioSetup/releases/tag/renderview-pro-v0.0.71",
-        "published_at":  "2026-12-21T20:04:46Z"
+        "url":  "https://github.com/kielpease/BlenderStudioSetup/releases/download/blender-object-renamer-v0.1.18/blender_object_renamer-0.1.18.zip",
+        "release":  "https://github.com/kielpease/BlenderStudioSetup/releases/tag/blender-object-renamer-v0.1.18",
+        "published_at":  "2026-12-21T22:03:49Z"
     }
 ]

@@ -1,4 +1,4 @@
-﻿{
+{
     "schema_version":  1,
     "status":  "published",
     "repository":  "https://github.com/kielpease/BlenderStudioSetup",
@@ -110,19 +110,19 @@
                    {
                        "id":  "blender_object_renamer",
                        "name":  "Blender Object Renamer",
-                       "stable_version":  "0.1.17",
+                       "stable_version":  "0.1.18",
                        "blender_compatibility":  {
                                                      "minimum":  "5.2.0",
                                                      "maximum":  null
                                                  },
                        "package":  {
-                                       "filename":  "blender_object_renamer-0.1.17.zip",
-                                       "download_url":  "https://github.com/kielpease/BlenderStudioSetup/releases/download/blender-object-renamer-v0.1.17/blender_object_renamer-0.1.17.zip",
-                                       "sha256":  "d3af171a8b44a034804e3be8dbfe032669f9efe1285ba75b2897aff609ce4370"
+                                       "filename":  "blender_object_renamer-0.1.18.zip",
+                                       "download_url":  "https://github.com/kielpease/BlenderStudioSetup/releases/download/blender-object-renamer-v0.1.18/blender_object_renamer-0.1.18.zip",
+                                       "sha256":  "29731d010e1b65426c8b5df2c5ba7824508d8eddbde50b5d854440dc0a1bc17a"
                                    },
                        "source_repository":  "https://github.com/kielpease/BlenderObjectRenamer",
-                       "source_revision":  "c92f46243dd7e53c9a606fdd3e27d33a38c465de",
-                       "release_date":  "2026-12-21",
+                       "source_revision":  "d2d46ccd077602044f821764e886e773fb9568d2",
+                       "release_date": "2026-12-21",
                        "dependencies":  {
                                             "required":  [
 
@@ -131,13 +131,13 @@
 
                                                          ]
                                         },
-                       "release_notes":  "Provides independent rename windows, naming previews, affixes and numbering, with undoable selected-object batch renaming.",
+                       "release_notes": "Adds a bottom gap, divider, and Blender Output Properties heading below the rename controls; sidebar layouts and naming behavior are unchanged.",
                        "known_limitations":  [
                                                  "Package metadata still labels this build a development prototype."
                                              ],
                        "approval":  {
                                         "owner_approved":  true,
-                                        "manual_testing":  "owner-reported tested and working in current setup on Windows 11; test date not recorded"
+                                        "manual_testing": "owner approved this exact ZIP after manual testing; source-reported runtime and GUI checks passed on Windows, Blender 5.2.5 LTS (5f2fd03c4701); exact 5.2.4 remains unverified; test date not recorded"
                                     }
                    },
                    {
