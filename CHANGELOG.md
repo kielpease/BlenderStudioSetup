@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added the central managed-tool registry, suite command/approval gates, handoff and per-checkout audit, plus a read-only registry validator. Preserved existing release procedures and catalog; no tool releases created.
+
 - Published BlenderToolbar 1.0.12, verified the downloaded asset checksum against the source stable ZIP, and updated the published catalog. See docs/blender_toolbar_1.0.12_release.md.
 
 - Published owner-approved Object Renamer 0.1.18, verified its public asset checksum, and updated only its catalog entry. Version 0.1.17 remains available for rollback; see `docs/object_renamer_0.1.18_release.md`.

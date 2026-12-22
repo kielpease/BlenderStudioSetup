@@ -6,6 +6,8 @@ Central distribution of manually installed, owner-approved stable Blender add-on
 
 ## Decisions
 
+- Integrated Global Codex Repository Protocol v1.0 coordination instructions and a central tool registry. Setup audit covers seven source owners and four nested alternate checkouts. No tool branches or releases changed. See `docs/agents/suite-audit.md` for stale checkouts, RenderView 0.0.73/catalog 0.0.71 mismatch, and unavailable legacy PR access. Coordinator setup is validated for main under the owner's #STABLE authorization; source checkout discrepancies remain audit-only exclusions, so no suite-wide STABLE claim is made.
+
 - Published Object Renamer 0.1.18 from source revision `d2d46ccd077602044f821764e886e773fb9568d2` after exact-package owner approval. Public download checksum and existing validation scripts passed. Other catalog packages are unchanged; 0.1.17 remains available for rollback. See `docs/object_renamer_0.1.18_release.md` for testing evidence and limitations.
 - All six versioned releases are now published publicly. Every downloaded asset matched the catalog SHA-256. Local manifest status is `published` with actual asset URLs and central release dates; the catalog and release records are included in this publication commit. See `docs/published_releases.json`. Earlier draft and partial-publication notes below are historical.
 - Publication was authorized. Created `blender-toolbar-v1.0.11` with the exact staged Toolbar ZIP, but anonymous download verification returned 404 because BlenderStudioSetup is private. Stopped before creating the other five releases or updating catalog URLs/status. The existing pilot release was untouched. Resolve distribution visibility before resuming; do not recreate or replace the Toolbar asset.

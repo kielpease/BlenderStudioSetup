@@ -1,0 +1,106 @@
+# Suite coordination handoff
+
+## Coordinator stabilization - 2026-12-22
+
+Owner issued #STABLE for the completed registry/protocol setup. Intended changes
+are limited to BlenderStudioSetup main; all source repositories are audit-only
+dependencies for this milestone. Registry and manifest validation, all six staged
+package checks, and whitespace checks passed. No package/catalog changes, version
+increments, release tags or releases are part of this stabilization. No Blender
+runtime checks are claimed for these documentation/registry changes.
+
+Fetch verified no divergence or unmerged branch work. Spline and nested Renamer
+and RenderView checkouts remain behind their remotes as detailed in suite-audit.md;
+their source branches were deliberately excluded from this setup integration.
+RenderView 0.0.73 publication remains separate #RELEASE work. These exclusions
+prevent any claim that the whole suite was synchronized by this coordinator task.
+After commit/push, fetch and verify coordinator HEAD equals origin/main before
+reporting this coordinator milestone STABLE. The audit is a historical snapshot,
+not an assertion that future checkouts are synchronized.
+
+Global Codex Repository Protocol v1.0 applies. `tool-registry.json` is the single
+tool inventory; `manifest.json` remains the published package catalog. Existing
+PROJECT_STATUS.md, CHANGELOG.md, RELEASE_POLICY.md and docs/release_procedure.md
+remain authoritative records; do not duplicate them into new status/decision files.
+
+## Scope and commands
+
+Resolve tools through repository URL, not folder name. Audit every discovered
+checkout including ignored Toolbar projects/. Alternate checkouts share one
+owner and release identity, not independent release candidates. Parent commits
+do not save nested repositories. Inspect source AGENTS.md and available
+docs/agents/repository-handoff.md, project-status.md and decisions.md in each.
+
+| Command | Authorized action and boundary |
+| --- | --- |
+| #AUDIT | Fetch references and inspect roots/remotes, branches/upstreams, stable policy, dirty/untracked/ignored artifacts, ahead/behind/divergence, local-only commits, unmerged local/remote branches, PRs when accessible, stashes, worktrees, dependency/catalog mismatches. No source edits, merge, commit or push. |
+| #SYNC | Audit, then fast-forward-only relevant branches with no overwrite; read new handoffs and verify dependency versions. Never automatically stash, reset, discard or merge divergence. No push. |
+| #SAVE | Audit; identify intended work per repo, update concise handoff, commit independently and push corresponding development branches, fetch and compare SHAs. Includes unfinished work; never label it stable or integrate into stable implicitly. If development target is ambiguous, clarify. |
+| #MERGE | Identify explicit source/target, fetch, review unmerged commits/conflicts, follow source branch protections/PR requirements, validate integration, push authorized target and fetch/verify. Clarify ambiguous intent; no blanket merging. |
+| #STABLE | Audit; identify completed versus experimental/excluded work, validate per repo, integrate only approved completed work into documented stable branches, verify dependencies, push and fetch/compare each stable SHA. No automatic version bumps, release tags, or releases. |
+| #RELEASE | Complete #STABLE for selected required repositories, then apply eligibility gate below and existing release procedure. Publish only approved eligible tools, independently verify assets, then update catalog and push/fetch/verify coordinator. |
+
+Generic references to keywords are not commands. Suite coordination does not
+authorize modifying every tool during a Studio-only setup task. Absent checkout,
+unavailable remote/PR access or unavailable Blender tests must be reported, never
+silently treated as passing. Preserve branch protections and required reviews.
+
+## Release eligibility gate
+
+1. Select tool scope; explicitly exclude legacy Render Controls by default.
+2. Read the owning repository's stable approval, changelog, version source,
+   build procedure and exact tested ZIP hash. Branch freshness, a newer version,
+   or documentation-only commits do not establish approved unreleased changes.
+3. Compare owner-approved stable version/revision/hash with central manifest,
+   published release records, actual GitHub releases/tags/assets, and additional
+   destinations (Spline's existing Extensions listing). Existing version + same
+   hash is a no-op, not a new release. Same version + different hash is BLOCKED;
+   never overwrite/reuse published versions. Resolve prerelease/draft/partial
+   upload states before retrying. Never invent URLs, dates or approvals.
+4. If no eligible stable changes exist, report no release needed. Do not bump a
+   version or rebuild just to make the suite uniform. If source stable is approved
+   but absent centrally, it is a candidate, not permission during setup/audit.
+5. Verify each candidate independently: source revision and package payload,
+   identity/version, compatibility, structure, dependencies, SHA-256, owner exact
+   ZIP acceptance, source runtime/GUI evidence and limitations. Record tests
+   performed here separately from owner/source reports. Don't install production
+   Blender or infer testing from minimum-version metadata.
+6. Follow docs/release_procedure.md. Publish exact versioned asset first, retain
+   rollback assets, publicly download and verify hash. Only then update that
+   tool's manifest entry and release record. Leave other entries unchanged.
+7. Validate integrated catalog/packages, commit intended coordinator changes when
+   authorized, push, fetch, compare branch SHAs and verify public catalog. A failed
+   tool blocks that tool; report partial suite results rather than claiming all
+   released. Independent verified releases need not be overwritten or rolled back.
+
+## Cross-machine and completion report
+
+Never assume ignored ZIPs, absolute paths or chat history exist elsewhere. Use
+approved distribution assets and verified source commits, not generated source
+archives as installable add-ons. Stable branch fields were checked against current
+promotion history; confirm policy before merges, not merely origin/HEAD.
+
+For each affected checkout report:
+
+```text
+Repository:
+Remote:
+Current branch:
+Stable branch:
+Working tree:
+Ahead/behind:
+Unmerged work:
+Local commit SHA:
+Remote commit SHA:
+Remote verification:
+Tests/validation:
+Release version (if applicable):
+Remaining work:
+Completion status:
+```
+
+LOCAL means uncommitted/unpublished local work; SAVED means intended development
+committed, pushed and fetched/verified; STABLE adds validated stable integration;
+RELEASED adds verified versioned publication. BLOCKED identifies failed required
+sync, tests, dependencies, integration or release checks. See the current audit
+in `suite-audit.md`; do not mistake that snapshot for future synchronization.

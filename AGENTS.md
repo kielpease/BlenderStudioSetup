@@ -2,6 +2,38 @@
 
 ## Mission
 
+This project applies Global Codex Repository Protocol v1.0 through the suite
+coordination rules in `docs/agents/repository-handoff.md`. Read that file and
+`tool-registry.json` before suite work. This repository coordinates Git and
+release records; it does not become a runtime package manager. Independent
+repositories remain authoritative. Relative checkout paths are hints: verify
+root and remote identity before operating. Never clone duplicate repositories
+merely because a hint is missing; find an existing checkout or report it missing.
+
+### Mandatory repository protocol
+
+Before development identify root, remote, current branch/upstream, designated
+stable branch, all affected independent/nested checkouts, and applicable AGENTS
+and handoff files. Fetch remotes and inspect dirty/untracked/ignored release
+artifacts, ahead/behind/divergence, local/remote unmerged branches, stashes,
+worktrees, and local-only commits. Safely fast-forward only the branch intended
+for authorized development/synchronization; audit-only source checkouts stay
+untouched. Preserve local work; never automatically stash, reset, clean, or merge
+divergence. Stop affected operations on unresolved conflicts. Fetch failure means
+remote state is unverified, not synchronized.
+
+Suite keyword commands apply to managed tools relevant to the user's scope,
+including their alternate nested checkouts. The command matrix and release gate
+in the handoff are mandatory. No command authorizes unrelated repository changes,
+force pushes, history rewrites, destructive resets/clean, branch/stash deletion,
+remote changes, bypassing protections, or publishing sensitive files.
+
+Before completion inspect every affected repository's status/upstream and
+unmerged work. After authorized pushes fetch and compare local and remote SHAs;
+a successful push alone is not proof of synchronization. Report each repository
+using the handoff format. Use LOCAL, SAVED, STABLE, RELEASED, or BLOCKED accurately;
+never claim suite STABLE/RELEASED while a required repository is blocked.
+
 BlenderStudioSetup is the central distribution repository for explicitly approved, tested stable Blender add-on ZIP packages. Each add-on's independent repository remains its source of truth. Keep this repository focused on stable packages, a machine-readable manifest, release documentation, compatibility information, and lightweight validation.
 
 Installations and updates are manual. Do not build a custom Blender distribution, installer application, automatic package manager, backend service, or database. BlenderToolbar may check the stable manifest and link to approved downloads; it must remain useful offline and must not install, update, enable, or disable add-ons automatically.

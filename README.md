@@ -1,5 +1,11 @@
 # BlenderStudioSetup
 
+Suite Git/release coordination uses [tool-registry.json](tool-registry.json) and
+the [repository protocol handoff](docs/agents/repository-handoff.md). The registry
+describes source checkouts and procedures; `manifest.json` remains the published
+download catalog. See the [setup audit](docs/agents/suite-audit.md) for outstanding
+synchronization and release discrepancies.
+
 BlenderStudioSetup is the central home for approved stable add-on releases used by the BAS graphics team. Add-on development stays in independent source repositories. This repository records stable versions, compatibility, checksums, release notes, and download links.
 
 Installations and updates are manual. There is no custom Blender distribution or installer. BlenderToolbar may read the manifest and link to GitHub Release downloads; it will not install or update packages automatically.
