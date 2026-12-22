@@ -6,19 +6,19 @@
                    {
                        "id":  "blender_toolbar",
                        "name":  "BlenderToolbar",
-                       "stable_version":  "1.0.11",
+                       "stable_version":  "1.0.12",
                        "blender_compatibility":  {
                                                      "minimum":  "5.2.0",
                                                      "maximum":  null
                                                  },
                        "package":  {
-                                       "filename":  "BlenderToolbar-1.0.11.zip",
-                                       "download_url":  "https://github.com/kielpease/BlenderStudioSetup/releases/download/blender-toolbar-v1.0.11/BlenderToolbar-1.0.11.zip",
-                                       "sha256":  "dfbeb4f2d9f5d0f291e443e3bfa7d571b703332a3949616211178f142cea732d"
+                                       "filename":  "BlenderToolbar-1.0.12.zip",
+                                       "download_url":  "https://github.com/kielpease/BlenderStudioSetup/releases/download/blender-toolbar-v1.0.12/BlenderToolbar-1.0.12.zip",
+                                       "sha256":  "053714ee2b9eb3147d910fbb2d5a050cd509a414e5c696a6172f8457183563e4"
                                    },
                        "source_repository":  "https://github.com/kielpease/BlenderToolbar",
-                       "source_revision":  "1233de5cb72b98c0054da0aa6f395c86f504726c",
-                       "release_date":  "2026-12-21",
+                       "source_revision":  "24fbdcd93603d7e31ba8c21b5ae0e78ae7ca0ea5",
+                       "release_date":  "2026-12-22",
                        "dependencies":  {
                                             "required":  [
 
@@ -32,13 +32,13 @@
                                                              "blender_render_controls"
                                                          ]
                                         },
-                       "release_notes":  "Adds the Open RenderView Frame Buffer action with optional RenderView PRO routing and improves independent tool windows and viewport focus recovery.",
+                       "release_notes":  "Adds offline-safe stable add-on update checks with optional startup notifications and manual download links, improves package version detection, and separates full-width popup controls from Blender output properties.",
                        "known_limitations":  [
 
                                              ],
                        "approval":  {
                                         "owner_approved":  true,
-                                        "manual_testing":  "owner-reported tested and working in current setup on Windows 11; test date not recorded"
+                                        "manual_testing":  "Owner approved stable promotion. Blender 5.2.5 LTS build 5f2fd03c4701: 39 offline tests, background lifecycle and partial-registration checks, and fixture-based update UI/helper-process validation passed. Exact Blender 5.2.4 and live catalog/download flow remain unverified."
                                     }
                    },
                    {
@@ -122,7 +122,7 @@
                                    },
                        "source_repository":  "https://github.com/kielpease/BlenderObjectRenamer",
                        "source_revision":  "d2d46ccd077602044f821764e886e773fb9568d2",
-                       "release_date": "2026-12-21",
+                       "release_date":  "2026-12-21",
                        "dependencies":  {
                                             "required":  [
 
@@ -131,13 +131,13 @@
 
                                                          ]
                                         },
-                       "release_notes": "Adds a bottom gap, divider, and Blender Output Properties heading below the rename controls; sidebar layouts and naming behavior are unchanged.",
+                       "release_notes":  "Adds a bottom gap, divider, and Blender Output Properties heading below the rename controls; sidebar layouts and naming behavior are unchanged.",
                        "known_limitations":  [
                                                  "Package metadata still labels this build a development prototype."
                                              ],
                        "approval":  {
                                         "owner_approved":  true,
-                                        "manual_testing": "owner approved this exact ZIP after manual testing; source-reported runtime and GUI checks passed on Windows, Blender 5.2.5 LTS (5f2fd03c4701); exact 5.2.4 remains unverified; test date not recorded"
+                                        "manual_testing":  "owner approved this exact ZIP after manual testing; source-reported runtime and GUI checks passed on Windows, Blender 5.2.5 LTS (5f2fd03c4701); exact 5.2.4 remains unverified; test date not recorded"
                                     }
                    },
                    {

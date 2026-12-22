@@ -1,4 +1,4 @@
-Current status: all six versioned releases are published and public downloads were verified against catalog SHA-256 values. See docs/published_releases.json. The manifest records the verified asset URLs and publication dates. Earlier preparation and partial-publication notes below are historical.
+Current status: BlenderToolbar 1.0.12 is published at https://github.com/kielpease/BlenderStudioSetup/releases/tag/blender-toolbar-v1.0.12. Its downloaded ZIP checksum matches the source stable archive and catalog. See docs/blender_toolbar_1.0.12_release.md and docs/published_releases.json.
 
 # Publication status
 

@@ -33,4 +33,4 @@ MaxToBlender is the selected Windows desktop tool for converting legacy MAX scen
 
 ## BlenderToolbar integration
 
-The intended update check is a lightweight read of the stable manifest. BlenderToolbar should show installed and available versions, compatibility, and download access. Manual checks are required; optional startup checks may be considered. Offline use must remain normal. See [the integration contract](docs/blendertoolbar_integration.md).
+BlenderToolbar 1.0.12 reads the published manifest for installed and stable versions, compatibility, and manual downloads. Startup checks are opt-in; checks never install or enable add-ons, and normal toolbar use remains available offline. See [the integration contract](docs/blendertoolbar_integration.md).
