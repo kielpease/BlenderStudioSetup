@@ -6,6 +6,8 @@ Central distribution of manually installed, owner-approved stable Blender add-on
 
 ## Decisions
 
+- RenderView PRO 0.0.73 is now centrally published with verified SHA-256 `ea3f1cdd93e62ab33f137f6c81b72e0a1177b13e0016dfbda74bd44a0bba7539`, resolving the previous 0.0.73 source/0.0.71 catalog mismatch. See `docs/renderview_pro_0.0.73_release.md` for owner approval, source testing, limitations, and publication checks. Older audit/handoff pending-release statements are historical.
+
 - Integrated Global Codex Repository Protocol v1.0 coordination instructions and a central tool registry. Setup audit covers seven source owners and four nested alternate checkouts. No tool branches or releases changed. See `docs/agents/suite-audit.md` for stale checkouts, RenderView 0.0.73/catalog 0.0.71 mismatch, and unavailable legacy PR access. Coordinator setup is validated for main under the owner's #STABLE authorization; source checkout discrepancies remain audit-only exclusions, so no suite-wide STABLE claim is made.
 
 - Published Object Renamer 0.1.18 from source revision `d2d46ccd077602044f821764e886e773fb9568d2` after exact-package owner approval. Public download checksum and existing validation scripts passed. Other catalog packages are unchanged; 0.1.17 remains available for rollback. See `docs/object_renamer_0.1.18_release.md` for testing evidence and limitations.

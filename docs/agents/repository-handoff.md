@@ -1,5 +1,16 @@
 # Suite coordination handoff
 
+## RenderView PRO release - 2026-12-22
+
+Owner issued #RELEASE RenderView PRO 0.0.73. The coordinator, owning and nested
+source repositories, and Toolbar integration checkout passed fetch/clean/SHA
+checks. Approved ZIP matched all 36 files at source revision
+`6c312a2bf2438241a57d68ad9b6a1749cee02634`. New versioned release asset was
+published and publicly downloaded SHA-256 verified before updating the catalog.
+Version 0.0.71 remains available. No other packages or source repositories changed.
+See `../renderview_pro_0.0.73_release.md`; older pending-release notes below are
+historical. Commit/push must be fetched and SHA-verified before reporting RELEASED.
+
 ## Coordinator stabilization - 2026-12-22
 
 Owner issued #STABLE for the completed registry/protocol setup. Intended changes

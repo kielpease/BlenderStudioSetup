@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Published owner-approved RenderView PRO 0.0.73 with verified source payload and public download checksum. Updated its catalog entry and release records; 0.0.71 remains available for rollback. Other packages are unchanged.
+
 - Added the central managed-tool registry, suite command/approval gates, handoff and per-checkout audit, plus a read-only registry validator. Preserved existing release procedures and catalog; no tool releases created.
 
 - Published BlenderToolbar 1.0.12, verified the downloaded asset checksum against the source stable ZIP, and updated the published catalog. See docs/blender_toolbar_1.0.12_release.md.
