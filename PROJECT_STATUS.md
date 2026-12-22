@@ -6,7 +6,9 @@ Central distribution of manually installed, owner-approved stable Blender add-on
 
 ## Decisions
 
-- One primary checkout per active tool is the intended development layout. Render Controls is historical-only registry inventory; its active rendering/testing responsibilities move to RenderView PRO. Nested clones remain on disk pending deletion approval. Cross-repository consolidation is preserved on development branches pending stable integration; see `docs/agents/consolidation.md` for preserved ignored artifacts and validation blockers.
+- Consolidation's previously blocked packaging and combined workflows now pass with repaired Material Browser main `0d48167`. Existing consolidation branches are integrated into stable main without version bumps, releases, or directory deletion. Material Browser remains 0.1.8. See `docs/agents/consolidation.md` for the checkpoint and remote verification requirements; earlier blocked snapshots are historical.
+
+- One primary checkout per active tool is the intended development layout. Render Controls is historical-only registry inventory; its active rendering/testing responsibilities move to RenderView PRO. Nested clones remain on disk pending deletion approval. Cross-repository consolidation validation passed after Material Browser repair; completed work is authorized for stable integration without releases or deletions; see `docs/agents/consolidation.md` for preserved ignored artifacts and validation blockers.
 
 - RenderView PRO 0.0.73 is now centrally published with verified SHA-256 `ea3f1cdd93e62ab33f137f6c81b72e0a1177b13e0016dfbda74bd44a0bba7539`, resolving the previous 0.0.73 source/0.0.71 catalog mismatch. See `docs/renderview_pro_0.0.73_release.md` for owner approval, source testing, limitations, and publication checks. Older audit/handoff pending-release statements are historical.
 

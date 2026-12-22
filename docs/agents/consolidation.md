@@ -1,3 +1,13 @@
+# Stable consolidation checkpoint
+
+The previously blocked checks passed with primary Material Browser main 0d48167443ebedef46e374b8df0fdc7a25389235. Its 0.1.8 package remains unchanged; no 0.1.9 release was created. Existing successful checks were reused. Only blocked companion packaging, combined registration/routing, three-tool GUI, scene reload and actual Space-key focus checks were rerun, on isolated Windows Blender 5.2.5 LTS (5f2fd03c4701). All passed.
+
+Toolbar main d0d99c4fdcdfc7e2f8cf3bf7fad5767ad4ff9a6a and RenderView main c62e9f47bcc4f7529ca423c5801041f027e65386 were pushed, fetched and SHA-verified. The coordinator consolidation is integrated by this commit; verify its main against fetched origin/main before reporting STABLE. The one scene-popup test adjustment distinguishes the disabled RenderView provider message from direct legacy bundled compatibility; no production change was needed for that expectation.
+
+No repository directories, branches or stashes were deleted. No version, tag, software release, published catalog package or approved ZIP changed. Preserved ignored reports/scene remain local-only. Prior blocked/pre-save statuses below are historical evidence, not current blockers.
+
+Current validation: all previously blocked combined workflows passed with repaired Material Browser main at 0d48167. Existing branches are being integrated into main under explicit stable authorization; post-push fetch/SHA verification is required before reporting STABLE. Earlier blocked and pre-save statuses below are historical. No directory deletion or software release is included.
+
 # Primary checkout consolidation - 2026-12-22
 
 Status: stable integration BLOCKED by Material Browser. Development preservation uses branch `consolidation/primary-checkouts`; fetch/verify its pushed SHA before claiming SAVED. No software releases or

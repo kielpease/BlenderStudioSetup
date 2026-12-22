@@ -1,3 +1,15 @@
+# Stable consolidation checkpoint
+
+All targeted previously blocked combined checks passed after Material Browser repair at 0d48167. Toolbar main is pushed/fetched/verified at d0d99c4fdcdfc7e2f8cf3bf7fad5767ad4ff9a6a; RenderView main at c62e9f47bcc4f7529ca423c5801041f027e65386. Coordinator main integration is recorded by this commit and must be fetched/SHA-verified before final STABLE reporting. Existing branches are retained. No directories or software releases were deleted/created, and Material Browser remains published at 0.1.8. See consolidation.md for evidence; earlier pending/blocked statuses below are historical.
+
+# Consolidation stable integration - validation cleared
+
+Material Browser main is repaired and synchronized at 0d48167443ebedef46e374b8df0fdc7a25389235. Its package source and approved 0.1.8 ZIP are unchanged. The owner explicitly requested no 0.1.9 release.
+
+Reused the existing consolidation branches and prior passing pure/runtime/GUI evidence. Only previously blocked packaging, combined registration/routing, three-tool GUI, scene-reload popups and companion Space-key focus checks were rerun; all passed on isolated Windows Blender 5.2.5 LTS (5f2fd03c4701). The scene-popup test now separately checks RenderView's required-provider message and the bundled legacy saved-layout operator, correcting an obsolete retired-provider fallback expectation without changing production code.
+
+Registry/catalog validation passed; package hashes reproduce the approved Material Browser 0.1.8 and Renamer 0.1.18 ZIPs. Integrate only the completed consolidation into main in Studio Setup, Toolbar and RenderView PRO, then fetch/verify every stable SHA. No directory deletion, version increment, tag or software release is part of this integration. Prior blocked/LOCAL snapshots below are historical; preserved ignored artifacts remain local-only.
+
 # Suite coordination handoff
 
 ## Stable attempt - consolidation
