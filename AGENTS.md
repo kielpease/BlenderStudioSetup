@@ -10,6 +10,14 @@ repositories remain authoritative. Relative checkout paths are hints: verify
 root and remote identity before operating. Never clone duplicate repositories
 merely because a hint is missing; find an existing checkout or report it missing.
 
+Each active tool has one primary local checkout. Registry `tools` participates in
+suite operations; `retired_tools` preserves historical ownership only and must
+never be synchronized, built or released by default. Standalone Render Controls
+is retired in favor of RenderView PRO. Nested Toolbar/projects clones are held
+only pending explicit deletion authorization; they are not active sources.
+Use configurable development-root resolution in Toolbar, not machine-specific
+paths or nested clone fallbacks. See docs/agents/consolidation.md.
+
 ### Mandatory repository protocol
 
 Before development identify root, remote, current branch/upstream, designated

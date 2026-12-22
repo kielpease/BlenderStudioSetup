@@ -1,225 +1,188 @@
-﻿{
-    "schema_version":  1,
-    "path_base":  "Studio Setup checkout root; paths are portable layout hints, never proof of checkout identity",
-    "coordinator":  {
-                        "manifest":  "manifest.json",
-                        "stable_branch_evidence":  "Existing catalog publication history and origin/HEAD",
-                        "release_procedure":  "docs/release_procedure.md",
-                        "stable_branch":  "main",
-                        "repository":  "https://github.com/kielpease/BlenderStudioSetup"
-                    },
-    "tools":  [
-                  {
-                      "catalog_id":  "blender_toolbar",
-                      "name":  "BlenderToolbar",
-                      "repository":  "https://github.com/kielpease/BlenderToolbar",
-                      "checkout":  "../BlenderToolbar/BlenderToolbar",
-                      "alternate_checkouts":  [
-
-                                              ],
-                      "stable_branch":  "main",
-                      "stable_branch_evidence":  "Existing source stable promotion history on main and origin/HEAD=origin/main; revalidate against current owner instructions before integration.",
-                      "version_source":  "blender_toolbar/__init__.py (bl_info.version)",
-                      "release_destination":  "BlenderStudioSetup versioned GitHub Release assets, followed by manifest.json",
-                      "additional_distribution":  null,
-                      "build_procedure":  "python scripts/build_addon.py; owner approves exact resulting ZIP for stable/",
-                      "validation_procedure":  [
-                                                   "tests/blender_runtime.py",
-                                                   "tests/blender_gui.py (Toolbar: select relevant GUI suites)",
-                                                   "source validation/README testing records; isolated Blender and relevant pure tests"
-                                               ],
-                      "dependencies":  {
-                                           "required":  [
-
-                                                        ],
-                                           "optional":  [
-                                                            "spline_maker",
-                                                            "blender_material_browser",
-                                                            "blender_object_renamer",
-                                                            "blender_parametric_primitives",
-                                                            "renderview_pro",
-                                                            "blender_render_controls"
-                                                        ]
-                                       },
-                      "release_policy":  "Owner approval and testing for exact ZIP; no automatic rebuild, version bump, tag, or publication from branch freshness."
-                  },
-                  {
-                      "catalog_id":  "spline_maker",
-                      "name":  "Spline",
-                      "repository":  "https://github.com/kielpease/BlenderSpline",
-                      "checkout":  "../BlenderSpline/BlenderSpline",
-                      "alternate_checkouts":  [
-
-                                              ],
-                      "stable_branch":  "main",
-                      "stable_branch_evidence":  "Existing source stable promotion history on main and origin/HEAD=origin/main; revalidate against current owner instructions before integration.",
-                      "version_source":  "extension/spline_maker/blender_manifest.toml",
-                      "release_destination":  "BlenderStudioSetup versioned GitHub Release assets, followed by manifest.json",
-                      "additional_distribution":  "Existing Blender Extensions listing via source docs/RELEASING.md; verify separately",
-                      "build_procedure":  "scripts/Prepare-Release.ps1 and docs/RELEASING.md; preserve exact accepted ZIP",
-                      "validation_procedure":  [
-                                                   "scripts/Check-Release.ps1",
-                                                   "tests/release_checks.ps1",
-                                                   "docs/TEST_PLAN.md; isolated Blender background and GUI release gate"
-                                               ],
-                      "dependencies":  {
-                                           "required":  [
-
-                                                        ],
-                                           "optional":  [
-
-                                                        ]
-                                       },
-                      "release_policy":  "Owner approval and testing for exact ZIP; no automatic rebuild, version bump, tag, or publication from branch freshness."
-                  },
-                  {
-                      "catalog_id":  "blender_material_browser",
-                      "name":  "Scene Materials",
-                      "repository":  "https://github.com/kielpease/BlenderMaterialBrowser",
-                      "checkout":  "../BlenderMaterialBrowser",
-                      "alternate_checkouts":  [
-                                                  "../BlenderToolbar/BlenderToolbar/projects/BlenderMaterialBrowser"
-                                              ],
-                      "stable_branch":  "main",
-                      "stable_branch_evidence":  "Existing source stable promotion history on main and origin/HEAD=origin/main; revalidate against current owner instructions before integration.",
-                      "version_source":  "blender_material_browser/__init__.py (bl_info.version)",
-                      "release_destination":  "BlenderStudioSetup versioned GitHub Release assets, followed by manifest.json",
-                      "additional_distribution":  null,
-                      "build_procedure":  "python scripts/build_addon.py; owner approves exact resulting ZIP for stable/",
-                      "validation_procedure":  [
-                                                   "tests/blender_runtime.py",
-                                                   "tests/blender_gui.py (Toolbar: select relevant GUI suites)",
-                                                   "source validation/README testing records; isolated Blender and relevant pure tests"
-                                               ],
-                      "dependencies":  {
-                                           "required":  [
-
-                                                        ],
-                                           "optional":  [
-
-                                                        ]
-                                       },
-                      "release_policy":  "Owner approval and testing for exact ZIP; no automatic rebuild, version bump, tag, or publication from branch freshness."
-                  },
-                  {
-                      "catalog_id":  "blender_object_renamer",
-                      "name":  "Blender Object Renamer",
-                      "repository":  "https://github.com/kielpease/BlenderObjectRenamer",
-                      "checkout":  "../BlenderObjectRenamer",
-                      "alternate_checkouts":  [
-                                                  "../BlenderToolbar/BlenderToolbar/projects/BlenderObjectRenamer"
-                                              ],
-                      "stable_branch":  "main",
-                      "stable_branch_evidence":  "Existing source stable promotion history on main and origin/HEAD=origin/main; revalidate against current owner instructions before integration.",
-                      "version_source":  "blender_object_renamer/__init__.py (bl_info.version)",
-                      "release_destination":  "BlenderStudioSetup versioned GitHub Release assets, followed by manifest.json",
-                      "additional_distribution":  null,
-                      "build_procedure":  "python scripts/build_addon.py; owner approves exact resulting ZIP for stable/",
-                      "validation_procedure":  [
-                                                   "tests/blender_runtime.py",
-                                                   "tests/blender_gui.py (Toolbar: select relevant GUI suites)",
-                                                   "source validation/README testing records; isolated Blender and relevant pure tests"
-                                               ],
-                      "dependencies":  {
-                                           "required":  [
-
-                                                        ],
-                                           "optional":  [
-
-                                                        ]
-                                       },
-                      "release_policy":  "Owner approval and testing for exact ZIP; no automatic rebuild, version bump, tag, or publication from branch freshness."
-                  },
-                  {
-                      "catalog_id":  "blender_parametric_primitives",
-                      "name":  "Parametric Primitives",
-                      "repository":  "https://github.com/kielpease/BlenderParametricPrimitives",
-                      "checkout":  "../BlenderParametricPrimitives",
-                      "alternate_checkouts":  [
-
-                                              ],
-                      "stable_branch":  "main",
-                      "stable_branch_evidence":  "Existing source stable promotion history on main and origin/HEAD=origin/main; revalidate against current owner instructions before integration.",
-                      "version_source":  "blender_parametric_primitives/__init__.py (bl_info.version)",
-                      "release_destination":  "BlenderStudioSetup versioned GitHub Release assets, followed by manifest.json",
-                      "additional_distribution":  null,
-                      "build_procedure":  "python scripts/build_addon.py; owner approves exact resulting ZIP for stable/",
-                      "validation_procedure":  [
-                                                   "Build script parses packaged Python with ast before ZIP creation",
-                                                   "README.md and stable/README.md; owner exact-ZIP manual acceptance",
-                                                   "No checked-in tests directory found; isolated Blender registration/GUI/geometry checks must be supplied before new approval"
-                                               ],
-                      "dependencies":  {
-                                           "required":  [
-
-                                                        ],
-                                           "optional":  [
-
-                                                        ]
-                                       },
-                      "release_policy":  "Owner approval and testing for exact ZIP; no automatic rebuild, version bump, tag, or publication from branch freshness."
-                  },
-                  {
-                      "catalog_id":  "renderview_pro",
-                      "name":  "RenderView PRO",
-                      "repository":  "https://github.com/kielpease/RenderViewPRO",
-                      "checkout":  "../RenderViewPRO",
-                      "alternate_checkouts":  [
-                                                  "../BlenderToolbar/BlenderToolbar/projects/RenderViewPRO"
-                                              ],
-                      "stable_branch":  "main",
-                      "stable_branch_evidence":  "Existing source stable promotion history on main and origin/HEAD=origin/main; revalidate against current owner instructions before integration.",
-                      "version_source":  "renderview_pro/blender_manifest.toml",
-                      "release_destination":  "BlenderStudioSetup versioned GitHub Release assets, followed by manifest.json",
-                      "additional_distribution":  null,
-                      "build_procedure":  "scripts/build.ps1; Blender extension CLI; follow AGENTS.md and stable/README.md",
-                      "validation_procedure":  [
-                                                   "AGENTS.md stable checkpoint and stable/README.md",
-                                                   "docs/blender-studio-setup-release.md",
-                                                   "isolated Blender runtime, GUI, install/enable/uninstall; report engine/build"
-                                               ],
-                      "dependencies":  {
-                                           "required":  [
-
-                                                        ],
-                                           "optional":  [
-
-                                                        ]
-                                       },
-                      "release_policy":  "Owner approval and testing for exact ZIP; no automatic rebuild, version bump, tag, or publication from branch freshness."
-                  },
-                  {
-                      "catalog_id":  null,
-                      "name":  "Blender Render Controls (legacy)",
-                      "repository":  "https://github.com/kielpease/BlenderRenderControls",
-                      "checkout":  "../BlenderRenderControls",
-                      "alternate_checkouts":  [
-                                                  "../BlenderToolbar/BlenderToolbar/projects/BlenderRenderControls"
-                                              ],
-                      "stable_branch":  "main",
-                      "stable_branch_evidence":  "Existing 0.1.15 stable promotion on main; origin/HEAD=origin/main",
-                      "version_source":  "blender_render_controls/__init__.py (bl_info.version)",
-                      "release_destination":  "Source stable/ only; not eligible for central catalog publication without explicit scope approval",
-                      "additional_distribution":  null,
-                      "build_procedure":  "python scripts/build_addon.py",
-                      "validation_procedure":  [
-                                                   "tests/blender_runtime.py",
-                                                   "tests/blender_gui.py",
-                                                   "VALIDATION.md"
-                                               ],
-                      "dependencies":  {
-                                           "optional":  [
-
-                                                        ],
-                                           "required":  [
-
-                                                        ]
-                                       },
-                      "release_policy":  "Legacy migration reference; excluded from default suite releases. Rendering ownership is RenderView PRO."
-                  }
-              ],
-    "excluded":  [
-                     "MaxToBlender: separate desktop tool, not managed by this add-on release scope",
-                     "SUI and backup directories: not referenced by catalog or managed tool dependencies; no authorization to manage"
-                 ]
+{
+  "schema_version": 1,
+  "path_base": "Studio Setup checkout root; paths are portable layout hints, never proof of checkout identity",
+  "coordinator": {
+    "manifest": "manifest.json",
+    "stable_branch_evidence": "Existing catalog publication history and origin/HEAD",
+    "release_procedure": "docs/release_procedure.md",
+    "stable_branch": "main",
+    "repository": "https://github.com/kielpease/BlenderStudioSetup"
+  },
+  "tools": [
+    {
+      "catalog_id": "blender_toolbar",
+      "name": "BlenderToolbar",
+      "repository": "https://github.com/kielpease/BlenderToolbar",
+      "checkout": "../BlenderToolbar/BlenderToolbar",
+      "alternate_checkouts": [],
+      "stable_branch": "main",
+      "stable_branch_evidence": "Existing source stable promotion history on main and origin/HEAD=origin/main; revalidate against current owner instructions before integration.",
+      "version_source": "blender_toolbar/__init__.py (bl_info.version)",
+      "release_destination": "BlenderStudioSetup versioned GitHub Release assets, followed by manifest.json",
+      "additional_distribution": null,
+      "build_procedure": "python scripts/build_addon.py; owner approves exact resulting ZIP for stable/",
+      "validation_procedure": [
+        "tests/blender_runtime.py",
+        "tests/blender_gui.py (Toolbar: select relevant GUI suites)",
+        "source validation/README testing records; isolated Blender and relevant pure tests",
+        "tests/test_dev_paths.py; BLENDER_TOOLS_DEV_ROOT primary checkouts only"
+      ],
+      "dependencies": {
+        "required": [],
+        "optional": [
+          "spline_maker",
+          "blender_material_browser",
+          "blender_object_renamer",
+          "blender_parametric_primitives",
+          "renderview_pro"
+        ]
+      },
+      "release_policy": "Owner approval and testing for exact ZIP; no automatic rebuild, version bump, tag, or publication from branch freshness."
+    },
+    {
+      "catalog_id": "spline_maker",
+      "name": "Spline",
+      "repository": "https://github.com/kielpease/BlenderSpline",
+      "checkout": "../BlenderSpline/BlenderSpline",
+      "alternate_checkouts": [],
+      "stable_branch": "main",
+      "stable_branch_evidence": "Existing source stable promotion history on main and origin/HEAD=origin/main; revalidate against current owner instructions before integration.",
+      "version_source": "extension/spline_maker/blender_manifest.toml",
+      "release_destination": "BlenderStudioSetup versioned GitHub Release assets, followed by manifest.json",
+      "additional_distribution": "Existing Blender Extensions listing via source docs/RELEASING.md; verify separately",
+      "build_procedure": "scripts/Prepare-Release.ps1 and docs/RELEASING.md; preserve exact accepted ZIP",
+      "validation_procedure": [
+        "scripts/Check-Release.ps1",
+        "tests/release_checks.ps1",
+        "docs/TEST_PLAN.md; isolated Blender background and GUI release gate"
+      ],
+      "dependencies": {
+        "required": [],
+        "optional": []
+      },
+      "release_policy": "Owner approval and testing for exact ZIP; no automatic rebuild, version bump, tag, or publication from branch freshness."
+    },
+    {
+      "catalog_id": "blender_material_browser",
+      "name": "Scene Materials",
+      "repository": "https://github.com/kielpease/BlenderMaterialBrowser",
+      "checkout": "../BlenderMaterialBrowser",
+      "alternate_checkouts": [],
+      "stable_branch": "main",
+      "stable_branch_evidence": "Existing source stable promotion history on main and origin/HEAD=origin/main; revalidate against current owner instructions before integration.",
+      "version_source": "blender_material_browser/__init__.py (bl_info.version)",
+      "release_destination": "BlenderStudioSetup versioned GitHub Release assets, followed by manifest.json",
+      "additional_distribution": null,
+      "build_procedure": "python scripts/build_addon.py; owner approves exact resulting ZIP for stable/",
+      "validation_procedure": [
+        "tests/blender_runtime.py",
+        "tests/blender_gui.py (Toolbar: select relevant GUI suites)",
+        "source validation/README testing records; isolated Blender and relevant pure tests"
+      ],
+      "dependencies": {
+        "required": [],
+        "optional": []
+      },
+      "release_policy": "Owner approval and testing for exact ZIP; no automatic rebuild, version bump, tag, or publication from branch freshness."
+    },
+    {
+      "catalog_id": "blender_object_renamer",
+      "name": "Blender Object Renamer",
+      "repository": "https://github.com/kielpease/BlenderObjectRenamer",
+      "checkout": "../BlenderObjectRenamer",
+      "alternate_checkouts": [],
+      "stable_branch": "main",
+      "stable_branch_evidence": "Existing source stable promotion history on main and origin/HEAD=origin/main; revalidate against current owner instructions before integration.",
+      "version_source": "blender_object_renamer/__init__.py (bl_info.version)",
+      "release_destination": "BlenderStudioSetup versioned GitHub Release assets, followed by manifest.json",
+      "additional_distribution": null,
+      "build_procedure": "python scripts/build_addon.py; owner approves exact resulting ZIP for stable/",
+      "validation_procedure": [
+        "tests/blender_runtime.py",
+        "tests/blender_gui.py (Toolbar: select relevant GUI suites)",
+        "source validation/README testing records; isolated Blender and relevant pure tests"
+      ],
+      "dependencies": {
+        "required": [],
+        "optional": []
+      },
+      "release_policy": "Owner approval and testing for exact ZIP; no automatic rebuild, version bump, tag, or publication from branch freshness."
+    },
+    {
+      "catalog_id": "blender_parametric_primitives",
+      "name": "Parametric Primitives",
+      "repository": "https://github.com/kielpease/BlenderParametricPrimitives",
+      "checkout": "../BlenderParametricPrimitives",
+      "alternate_checkouts": [],
+      "stable_branch": "main",
+      "stable_branch_evidence": "Existing source stable promotion history on main and origin/HEAD=origin/main; revalidate against current owner instructions before integration.",
+      "version_source": "blender_parametric_primitives/__init__.py (bl_info.version)",
+      "release_destination": "BlenderStudioSetup versioned GitHub Release assets, followed by manifest.json",
+      "additional_distribution": null,
+      "build_procedure": "python scripts/build_addon.py; owner approves exact resulting ZIP for stable/",
+      "validation_procedure": [
+        "Build script parses packaged Python with ast before ZIP creation",
+        "README.md and stable/README.md; owner exact-ZIP manual acceptance",
+        "No checked-in tests directory found; isolated Blender registration/GUI/geometry checks must be supplied before new approval"
+      ],
+      "dependencies": {
+        "required": [],
+        "optional": []
+      },
+      "release_policy": "Owner approval and testing for exact ZIP; no automatic rebuild, version bump, tag, or publication from branch freshness."
+    },
+    {
+      "catalog_id": "renderview_pro",
+      "name": "RenderView PRO",
+      "repository": "https://github.com/kielpease/RenderViewPRO",
+      "checkout": "../RenderViewPRO",
+      "alternate_checkouts": [],
+      "stable_branch": "main",
+      "stable_branch_evidence": "Existing source stable promotion history on main and origin/HEAD=origin/main; revalidate against current owner instructions before integration.",
+      "version_source": "renderview_pro/blender_manifest.toml",
+      "release_destination": "BlenderStudioSetup versioned GitHub Release assets, followed by manifest.json",
+      "additional_distribution": null,
+      "build_procedure": "scripts/build.ps1; Blender extension CLI; follow AGENTS.md and stable/README.md",
+      "validation_procedure": [
+        "AGENTS.md stable checkpoint and stable/README.md",
+        "docs/blender-studio-setup-release.md",
+        "isolated Blender runtime, GUI, install/enable/uninstall; report engine/build"
+      ],
+      "dependencies": {
+        "required": [],
+        "optional": []
+      },
+      "release_policy": "Owner approval and testing for exact ZIP; no automatic rebuild, version bump, tag, or publication from branch freshness."
+    }
+  ],
+  "excluded": [
+    "MaxToBlender: separate desktop tool, not managed by this add-on release scope",
+    "SUI and backup directories: not referenced by catalog or managed tool dependencies; no authorization to manage"
+  ],
+  "retired_tools": [
+    {
+      "catalog_id": null,
+      "name": "Blender Render Controls (legacy)",
+      "repository": "https://github.com/kielpease/BlenderRenderControls",
+      "checkout": "../BlenderRenderControls",
+      "alternate_checkouts": [],
+      "stable_branch": "main",
+      "stable_branch_evidence": "Existing 0.1.15 stable promotion on main; origin/HEAD=origin/main",
+      "version_source": "blender_render_controls/__init__.py (bl_info.version)",
+      "release_destination": "Source stable/ only; not eligible for central catalog publication without explicit scope approval",
+      "additional_distribution": null,
+      "build_procedure": "python scripts/build_addon.py",
+      "validation_procedure": [
+        "tests/blender_runtime.py",
+        "tests/blender_gui.py",
+        "VALIDATION.md"
+      ],
+      "dependencies": {
+        "optional": [],
+        "required": []
+      },
+      "release_policy": "Excluded from all active suite commands; retain owning repository and historical artifacts. Rendering is owned by RenderView PRO.",
+      "status": "retired"
+    }
+  ]
 }

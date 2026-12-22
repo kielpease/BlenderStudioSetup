@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Consolidated active suite inventory onto primary checkouts, retired standalone Render Controls from active commands, and documented checksum-verified preservation and migrated rendering test coverage. No repository directories or releases were removed or published.
+
 - Published owner-approved RenderView PRO 0.0.73 with verified source payload and public download checksum. Updated its catalog entry and release records; 0.0.71 remains available for rollback. Other packages are unchanged.
 
 - Added the central managed-tool registry, suite command/approval gates, handoff and per-checkout audit, plus a read-only registry validator. Preserved existing release procedures and catalog; no tool releases created.

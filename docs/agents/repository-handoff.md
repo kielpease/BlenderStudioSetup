@@ -1,5 +1,28 @@
 # Suite coordination handoff
 
+## Stable attempt - consolidation
+
+The owner requested #STABLE. Required combined Material Browser workflows remain
+blocked by pre-existing committed conflict markers in the owning source. Preserve
+consolidation on `consolidation/primary-checkouts` in Studio Setup, Toolbar, and
+RenderView PRO; do not integrate into main until the source repair and combined
+workflow checks pass. Pure suites (44 Toolbar, six RenderView), registry/catalog,
+and previously recorded isolated runtime/GUI checks passed. No new versions,
+tags, releases, or directory deletions are authorized by this stable attempt.
+Fetch and compare each development branch SHA after push before reporting SAVED.
+Primary Material/Renamer artifact copies remain ignored and local, not remotely
+backed up by the source commits. Overall completion remains BLOCKED for STABLE.
+
+## Primary checkout consolidation - local development
+
+Use only registry `tools` primary checkouts for active suite commands. All four
+nested checkout path entries have been removed. `retired_tools` preserves Render
+Controls ownership and historical procedures without authorizing active operations.
+Toolbar resolves primary source paths through BLENDER_TOOLS_DEV_ROOT or a relative
+parent/grandparent layout. Existing nested directories remain untouched pending
+separate deletion approval. Older audit snapshots below describe the prior layout.
+See consolidation.md for artifact preservation, migrated coverage, and blockers.
+
 ## RenderView PRO release - 2026-12-22
 
 Owner issued #RELEASE RenderView PRO 0.0.73. The coordinator, owning and nested
@@ -37,8 +60,10 @@ remain authoritative records; do not duplicate them into new status/decision fil
 ## Scope and commands
 
 Resolve tools through repository URL, not folder name. Audit every discovered
-checkout including ignored Toolbar projects/. Alternate checkouts share one
-owner and release identity, not independent release candidates. Parent commits
+checkout explicitly selected by the active registry. Until deleted, audit retained
+Toolbar projects/ clones only when asked about preservation/removal; never use
+them as active build or synchronization targets. Retired owners are historical
+inventory, not automatic suite-command targets. Parent commits
 do not save nested repositories. Inspect source AGENTS.md and available
 docs/agents/repository-handoff.md, project-status.md and decisions.md in each.
 
