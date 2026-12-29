@@ -6,6 +6,8 @@ Central distribution of manually installed, owner-approved stable Blender add-on
 
 ## Decisions
 
+- RenderView PRO 0.0.82 is published in both owning and central repositories. Owner confirmed the exact ZIP; public SHA-256 is d7748570f4bbea8557a48821ebdcc392b14f0bd9a21ae9c7026ea4fa2b18ee12. Only its catalog entry changed; see docs/renderview_pro_0.0.82_release.md. M6 formats remain planned and prior assets stay available.
+
 - Consolidation's previously blocked packaging and combined workflows now pass with repaired Material Browser main `0d48167`. Existing consolidation branches are integrated into stable main without version bumps, releases, or directory deletion. Material Browser remains 0.1.8. See `docs/agents/consolidation.md` for the checkpoint and remote verification requirements; earlier blocked snapshots are historical.
 
 - One primary checkout per active tool is the intended development layout. Render Controls is historical-only registry inventory; its active rendering/testing responsibilities move to RenderView PRO. Nested clones remain on disk pending deletion approval. Cross-repository consolidation validation passed after Material Browser repair; completed work is authorized for stable integration without releases or deletions; see `docs/agents/consolidation.md` for preserved ignored artifacts and validation blockers.

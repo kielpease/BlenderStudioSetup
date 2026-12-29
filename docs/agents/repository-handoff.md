@@ -1,3 +1,17 @@
+# RenderView PRO 0.0.82 release - 2026-12-29
+
+Owner authorized both owning and central releases and confirmed manual testing
+of the exact ZIP. Both assets are published and publicly downloaded SHA-verified:
+d7748570f4bbea8557a48821ebdcc392b14f0bd9a21ae9c7026ea4fa2b18ee12. Source main/tag payload is 5b086f68e2977b0549a72044a1eed0fca6b31347; no version bump or rebuild.
+Catalog updated only after public verification. Other tool entries/assets are
+unchanged. See ../renderview_pro_0.0.82_release.md for URLs, approval, tests and
+known limitations. M6 formats remain planned, not shipped. User test scenes were
+excluded from source commits. Production installations were untouched.
+
+Registry, manifest and package validators passed. Final main fetch/SHA and
+public-catalog verification follow this publication commit. Prior stable checkpoints
+below are historical, not a current release blocker.
+
 # Stable consolidation checkpoint
 
 All targeted previously blocked combined checks passed after Material Browser repair at 0d48167. Toolbar main is pushed/fetched/verified at d0d99c4fdcdfc7e2f8cf3bf7fad5767ad4ff9a6a; RenderView main at c62e9f47bcc4f7529ca423c5801041f027e65386. Coordinator main integration is recorded by this commit and must be fetched/SHA-verified before final STABLE reporting. Existing branches are retained. No directories or software releases were deleted/created, and Material Browser remains published at 0.1.8. See consolidation.md for evidence; earlier pending/blocked statuses below are historical.

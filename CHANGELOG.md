@@ -1,3 +1,7 @@
+## 2026-12-29 - RenderView PRO 0.0.82
+
+- Publish the exact owner-approved/tested ZIP in both source and central GitHub Releases, verify public hashes, and update only RenderView PRO catalog/source/approval records. Add Levels, Save Displayed and wipe/region polish; M6 format expansion remains pending. Preserve previous versioned assets and other add-ons.
+
 # Changelog
 
 ## Unreleased

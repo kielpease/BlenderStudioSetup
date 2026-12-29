@@ -136,12 +136,14 @@
       "name": "RenderView PRO",
       "repository": "https://github.com/kielpease/RenderViewPRO",
       "checkout": "../../RenderViewPRO",
-      "alternate_checkouts": ["../RenderViewPRO"],
+      "alternate_checkouts": [
+        "../RenderViewPRO"
+      ],
       "stable_branch": "main",
       "stable_branch_evidence": "Existing source stable promotion history on main and origin/HEAD=origin/main; revalidate against current owner instructions before integration.",
       "version_source": "renderview_pro/blender_manifest.toml",
       "release_destination": "BlenderStudioSetup versioned GitHub Release assets, followed by manifest.json",
-      "additional_distribution": null,
+      "additional_distribution": "RenderViewPRO versioned GitHub Releases with the identical approved ZIP: https://github.com/kielpease/RenderViewPRO/releases",
       "build_procedure": "scripts/build.ps1; Blender extension CLI; follow AGENTS.md and stable/README.md",
       "validation_procedure": [
         "AGENTS.md stable checkpoint and stable/README.md",

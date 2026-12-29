@@ -1,4 +1,4 @@
-Current status: all six catalog packages have published versioned assets. RenderView PRO is now 0.0.73; its public checksum and matching source payload were verified. See `renderview_pro_0.0.73_release.md` and `published_releases.json`. Earlier version, preparation and pending-release notes below are historical.
+Current status: all six catalog packages have published versioned assets. RenderView PRO is now 0.0.82; both public downloads match the owner-tested SHA-256 and stable source payload. See renderview_pro_0.0.82_release.md and published_releases.json. Prior pending/version notes below are historical.
 
 # Draft release readiness
 

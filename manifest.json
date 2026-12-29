@@ -1,4 +1,4 @@
-﻿{
+{
     "schema_version":  1,
     "status":  "published",
     "repository":  "https://github.com/kielpease/BlenderStudioSetup",
@@ -174,38 +174,35 @@
                                     }
                    },
                    {
-                       "id":  "renderview_pro",
-                       "name":  "RenderView PRO",
-                       "stable_version":  "0.0.73",
-                       "blender_compatibility":  {
-                                                     "minimum":  "5.2.0",
-                                                     "maximum":  null
-                                                 },
-                       "package":  {
-                                       "filename":  "renderview_pro-0.0.73.zip",
-                                       "download_url":  "https://github.com/kielpease/BlenderStudioSetup/releases/download/renderview-pro-v0.0.73/renderview_pro-0.0.73.zip",
-                                       "sha256":  "ea3f1cdd93e62ab33f137f6c81b72e0a1177b13e0016dfbda74bd44a0bba7539"
-                                   },
-                       "source_repository":  "https://github.com/kielpease/RenderViewPRO",
-                       "source_revision":  "6c312a2bf2438241a57d68ad9b6a1749cee02634",
-                       "release_date":  "2026-12-22",
-                       "dependencies":  {
-                                            "required":  [
-
-                                                         ],
-                                            "optional":  [
-
-                                                         ]
-                                        },
-                       "release_notes":  "Adds optional Live EEVEE preview with pause/resume and exit capture, refreshed render-pass and Cycles Cryptomatte capture from both render entry points, per-scene window size and zoom, and viewer fit/window controls.",
-                       "known_limitations":  [
-                                                 "Live Preview is EEVEE-only. Exit capture is opaque window-sized 8-bit viewport output without Render Result pass metadata.",
-                                                 "Toolbar Viewport Focus compatibility, undo/load transitions, advanced scenes, performance, macOS/Linux, V-Ray, and exact Blender 5.2.4 remain unverified."
-                                             ],
-                       "approval":  {
-                                        "owner_approved":  true,
-                                        "manual_testing":  "owner approved exact ZIP after manual use on 2026-12-22; source-reported runtime/GUI and install/enable/uninstall checks passed on Windows Blender 5.2.5 LTS (5f2fd03c4701); test date not recorded; approval date is separate"
-                                    }
+                     "id": "renderview_pro",
+                     "name": "RenderView PRO",
+                     "stable_version": "0.0.82",
+                     "blender_compatibility": {
+                       "minimum": "5.2.0",
+                       "maximum": null
+                     },
+                     "package": {
+                       "filename": "renderview_pro-0.0.82.zip",
+                       "download_url": "https://github.com/kielpease/BlenderStudioSetup/releases/download/renderview-pro-v0.0.82/renderview_pro-0.0.82.zip",
+                       "sha256": "d7748570f4bbea8557a48821ebdcc392b14f0bd9a21ae9c7026ea4fa2b18ee12"
+                     },
+                     "source_repository": "https://github.com/kielpease/RenderViewPRO",
+                     "source_revision": "5b086f68e2977b0549a72044a1eed0fca6b31347",
+                     "release_date": "2026-12-29",
+                     "dependencies": {
+                       "required": [],
+                       "optional": []
+                     },
+                     "release_notes": "Adds Levels histogram and live linked A/B adjustments, Save Displayed PNG/EXR, wipe grips and draggable region-edge handles; includes render-window/Ctrl+Enter layout improvements. PNG is 8-bit; EXR is 32-bit float.",
+                     "known_limitations": [
+                       "Levels recipes are session-only. Save Displayed exports full RGBA, excluding channel inspection, wipe/UI and checkerboard. PNG remains 8-bit SDR sRGB; EXR is adjusted scene-linear HDR. JPG/WEBP/TIFF and 16-bit PNG are planned M6 work.",
+                       "Large-image responsiveness/memory, unusual OCIO, macOS/Linux and V-Ray remain unverified.",
+                       "Live Preview is EEVEE-only, with opaque window-sized 8-bit exit capture and no Render Result passes. Live Preview Toolbar-focus, undo/load and advanced-scene compatibility remain unverified."
+                     ],
+                     "approval": {
+                       "owner_approved": true,
+                       "manual_testing": "Owner confirmed testing this exact 0.0.82 ZIP and authorized #STABLE/#RELEASE on 2026-12-29; manual test date not recorded. Isolated automated checks passed on Windows Blender 5.2.5 LTS (5f2fd03c4701), including screenshots, Levels/exports, original safety, save/Undo, gestures, install/uninstall and actual EEVEE/Cycles region renders."
+                     }
                    }
                ]
 }
