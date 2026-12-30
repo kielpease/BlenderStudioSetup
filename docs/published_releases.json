@@ -72,5 +72,15 @@
   "sha256": "d7748570f4bbea8557a48821ebdcc392b14f0bd9a21ae9c7026ea4fa2b18ee12",
   "source_revision": "5b086f68e2977b0549a72044a1eed0fca6b31347",
   "source_release": "https://github.com/kielpease/RenderViewPRO/releases/tag/v0.0.82"
+},
+{
+  "id": "renderview_pro",
+  "version": "0.0.88",
+  "url": "https://github.com/kielpease/BlenderStudioSetup/releases/download/renderview-pro-v0.0.88/renderview_pro-0.0.88.zip",
+  "release": "https://github.com/kielpease/BlenderStudioSetup/releases/tag/renderview-pro-v0.0.88",
+  "published_at": "2026-12-30T19:56:44Z",
+  "sha256": "938ae29bf41e153f2026dbcb73784c580037c4fac20de15ae5b5f93fba192c80",
+  "source_revision": "31497c1fc219aefb575882b4e22b36bc4555b73b",
+  "source_release": "https://github.com/kielpease/RenderViewPRO/releases/tag/v0.0.88"
 }
 ]

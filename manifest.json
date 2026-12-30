@@ -176,32 +176,34 @@
                    {
                      "id": "renderview_pro",
                      "name": "RenderView PRO",
-                     "stable_version": "0.0.82",
+                     "stable_version": "0.0.88",
                      "blender_compatibility": {
                        "minimum": "5.2.0",
                        "maximum": null
                      },
                      "package": {
-                       "filename": "renderview_pro-0.0.82.zip",
-                       "download_url": "https://github.com/kielpease/BlenderStudioSetup/releases/download/renderview-pro-v0.0.82/renderview_pro-0.0.82.zip",
-                       "sha256": "d7748570f4bbea8557a48821ebdcc392b14f0bd9a21ae9c7026ea4fa2b18ee12"
+                       "filename": "renderview_pro-0.0.88.zip",
+                       "download_url": "https://github.com/kielpease/BlenderStudioSetup/releases/download/renderview-pro-v0.0.88/renderview_pro-0.0.88.zip",
+                       "sha256": "938ae29bf41e153f2026dbcb73784c580037c4fac20de15ae5b5f93fba192c80"
                      },
                      "source_repository": "https://github.com/kielpease/RenderViewPRO",
-                     "source_revision": "5b086f68e2977b0549a72044a1eed0fca6b31347",
-                     "release_date": "2026-12-29",
+                     "source_revision": "31497c1fc219aefb575882b4e22b36bc4555b73b",
+                     "release_date": "2026-12-30",
                      "dependencies": {
                        "required": [],
                        "optional": []
                      },
-                     "release_notes": "Adds Levels histogram and live linked A/B adjustments, Save Displayed PNG/EXR, wipe grips and draggable region-edge handles; includes render-window/Ctrl+Enter layout improvements. PNG is 8-bit; EXR is 32-bit float.",
+                     "release_notes": "Cycles/EEVEE M6: PNG/TIFF 16-bit, EXR32, JPEG/WebP and quality preferences; kept-pass persistence and confirmed recovery cleanup; bounded Levels previews; paired windows, anchored file options, shared save folders and editable unsaved temp locations.",
                      "known_limitations": [
-                       "Levels recipes are session-only. Save Displayed exports full RGBA, excluding channel inspection, wipe/UI and checkerboard. PNG remains 8-bit SDR sRGB; EXR is adjusted scene-linear HDR. JPG/WEBP/TIFF and 16-bit PNG are planned M6 work.",
-                       "Large-image responsiveness/memory, unusual OCIO, macOS/Linux and V-Ray remain unverified.",
-                       "Live Preview is EEVEE-only, with opaque window-sized 8-bit exit capture and no Render Result passes. Live Preview Toolbar-focus, undo/load and advanced-scene compatibility remain unverified."
+                       "Current rendering scope is Cycles and EEVEE. Validation used Windows Blender 5.2.5 LTS; macOS/Linux, other monitor/DPI configurations and unusual OCIO/HDR displays remain unverified.",
+                       "Native Cancel X automation did not confirm cancellation; specific physical Cancel testing was not separately recorded. Owner approval does not claim this check passed.",
+                       "Unsaved kept slots remain temporary until the blend is saved. Existing saved slot libraries are not migrated automatically. Cleanup is manual; disk use may grow.",
+                       "Levels recipes remain session-only; Save Displayed bakes full-image RGBA without channel inspection, wipe/UI or background. JPEG discards alpha. Independent A/B/frame ranges and optional recipe/setup/PSD work remain deferred.",
+                       "Live Preview is EEVEE-only, with opaque window-sized 8-bit exit capture and no Render Result passes. Advanced scene, Toolbar-focus and undo/load compatibility remain unverified."
                      ],
                      "approval": {
                        "owner_approved": true,
-                       "manual_testing": "Owner confirmed testing this exact 0.0.82 ZIP and authorized #STABLE/#RELEASE on 2026-12-29; manual test date not recorded. Isolated automated checks passed on Windows Blender 5.2.5 LTS (5f2fd03c4701), including screenshots, Levels/exports, original safety, save/Undo, gestures, install/uninstall and actual EEVEE/Cycles region renders."
+                       "manual_testing": "Owner reviewed the exact 0.0.88 test ZIP, reported it looked good and issued #STABLE/#RELEASE on 2026-12-30; manual test date/procedure and specific physical Cancel coverage were not separately recorded. Automated Windows Blender 5.2.5 LTS checks passed for actual Cycles/EEVEE region renders, Levels/exports, file/path/source safety, kept-pass/migration/recovery and exact-ZIP lifecycle; known limits are retained."
                      }
                    }
                ]

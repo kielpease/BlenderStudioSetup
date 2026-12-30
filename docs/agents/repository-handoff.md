@@ -1,3 +1,19 @@
+# RenderView PRO 0.0.88 release - December 30, 2026
+
+Owner reviewed exact ZIP 0.0.88 and authorized #STABLE/#RELEASE. Owning source main
+and v0.0.88 payload are 31497c1fc219aefb575882b4e22b36bc4555b73b; current engine scope is Cycles/EEVEE.
+Both source and central assets were published and publicly downloaded/hash checked
+before catalog update. SHA-256: 938ae29bf41e153f2026dbcb73784c580037c4fac20de15ae5b5f93fba192c80.
+See ../renderview_pro_0.0.88_release.md for actual URLs/timestamps, owner-reported
+review, automated checks and known native-Cancel/platform/advanced-workflow limits.
+Do not claim physical Cancel passed. The approved package was not rebuilt.
+
+Only RenderView's catalog record and its release documentation changed. Other
+five tool entries, all prior assets and production profiles are untouched. The
+staged ZIP stays ignored under addons; immutable release assets provide handoff.
+Registry/catalog/package validators and final push/fetch/public-catalog verification
+must pass before reporting overall RELEASED. Older snapshots below are historical.
+
 # RenderView PRO 0.0.82 release - 2026-12-29
 
 Owner authorized both owning and central releases and confirmed manual testing
