@@ -44,19 +44,19 @@
                    {
                        "id":  "spline_maker",
                        "name":  "Spline",
-                       "stable_version":  "1.2.4",
+                       "stable_version":  "1.2.5",
                        "blender_compatibility":  {
                                                      "minimum":  "5.2.4",
                                                      "maximum":  null
                                                  },
                        "package":  {
-                                       "filename":  "spline-1.2.4.zip",
-                                       "download_url":  "https://github.com/kielpease/BlenderStudioSetup/releases/download/spline-maker-v1.2.4/spline-1.2.4.zip",
-                                       "sha256":  "4aeee2fbf8e0830827535252c8d330ec8aafaae8bdc1f1959a1b4d7f4bfe32ba"
+                                       "filename":  "spline-1.2.5.zip",
+                                       "download_url":  "https://github.com/kielpease/BlenderStudioSetup/releases/download/spline-maker-v1.2.5/spline-1.2.5.zip",
+                                       "sha256":  "20c2766abdc3a9f2903f0755b9180f6872b8536174fc4c23ddae96b50b4659df"
                                    },
                        "source_repository":  "https://github.com/kielpease/BlenderSpline",
-                       "source_revision":  "fd517c9c4256bc3013f97f5db321281e7e81fd9c",
-                       "release_date":  "2026-12-21",
+                       "source_revision":  "b7070a19b89189bf218f442b493f30eddd770efd",
+                       "release_date":  "2026-12-31",
                        "dependencies":  {
                                             "required":  [
 
@@ -65,31 +65,31 @@
 
                                                          ]
                                         },
-                       "release_notes":  "Shares Direction wings across viewports and saved files; includes Distances, Object Mode Make Planar, and Add Face for closed coplanar Bezier paths.",
+                       "release_notes":  "Per-curve display color and pixel line weight; adds the Add Mesh discovery tag for Add Face.",
                        "known_limitations":  [
-
-                                             ],
+                           "Exact Blender 5.2.4 and wider-platform validation are not recorded for this release."
+                       ],
                        "approval":  {
                                         "owner_approved":  true,
-                                        "manual_testing":  "owner-reported tested and working in current setup on Windows 11; test date not recorded"
+                                        "manual_testing":  "Owner-reported tested in Blender 5.2.5 LTS on Windows; exact Blender 5.2.4 not separately verified."
                                     }
                    },
                    {
                        "id":  "blender_material_browser",
                        "name":  "Scene Materials",
-                       "stable_version":  "0.1.8",
+                       "stable_version":  "0.1.13",
                        "blender_compatibility":  {
                                                      "minimum":  "5.2.0",
                                                      "maximum":  null
                                                  },
                        "package":  {
-                                       "filename":  "blender_material_browser-0.1.8.zip",
-                                       "download_url":  "https://github.com/kielpease/BlenderStudioSetup/releases/download/blender-material-browser-v0.1.8/blender_material_browser-0.1.8.zip",
-                                       "sha256":  "467b8ac9eb40202c8fb20add791e79ec781f2c4f43b3942e179ea2fe158066d2"
+                                       "filename":  "blender_material_browser-0.1.13.zip",
+                                       "download_url":  "https://github.com/kielpease/BlenderStudioSetup/releases/download/blender-material-browser-v0.1.13/blender_material_browser-0.1.13.zip",
+                                       "sha256":  "9106c4d7c30c8082fc46ea3f21b990f411ccadf4b69b8e57aa480615d0cac3c7"
                                    },
                        "source_repository":  "https://github.com/kielpease/BlenderMaterialBrowser",
-                       "source_revision":  "a8dd0ebd57da258594fd65b86c5b5d7f8787e146",
-                       "release_date":  "2026-12-21",
+                       "source_revision":  "75a4d99ebc9520230911af3847c90d4955faab77",
+                       "release_date":  "2026-12-31",
                        "dependencies":  {
                                             "required":  [
 
@@ -98,13 +98,14 @@
 
                                                          ]
                                         },
-                       "release_notes":  "Opens independent live Shader Editor windows with Scene Materials selection and remembered window sizing.",
+                       "release_notes":  "Adds active-slot and entire-object assignment, missing named-UV warnings, and a native material Preview panel.",
                        "known_limitations":  [
-                                                 "Package metadata still labels this build a development prototype."
-                                             ],
+                           "Package metadata retains the Development prototype warning.",
+                           "Exact Blender 5.2.4 and wider platform/DPI coverage are unverified."
+                       ],
                        "approval":  {
                                         "owner_approved":  true,
-                                        "manual_testing":  "owner-reported tested and working in current setup on Windows 11; test date not recorded"
+                                        "manual_testing":  "Owner-approved exact ZIP after Windows Blender 5.2.5 LTS background and GUI checks; exact Blender 5.2.4 and wider platform/DPI coverage remain unverified."
                                     }
                    },
                    {

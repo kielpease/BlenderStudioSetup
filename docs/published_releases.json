@@ -91,5 +91,27 @@
   "published_at": "2026-12-31T15:39:25Z",
   "sha256": "e7e9212ce2bbef543538f8f0c6158051d549d64419ab8b28aa2c448826329416",
   "source_revision": "95448bb0cd797a1139de4535cb2a76ad91d67457"
-}
+},
+
+    {
+        "id":  "spline_maker",
+        "version":  "1.2.5",
+        "url":  "https://github.com/kielpease/BlenderStudioSetup/releases/download/spline-maker-v1.2.5/spline-1.2.5.zip",
+        "release":  "https://github.com/kielpease/BlenderStudioSetup/releases/tag/spline-maker-v1.2.5",
+        "published_at":  "2026-12-31T22:15:35Z",
+        "sha256":  "20c2766abdc3a9f2903f0755b9180f6872b8536174fc4c23ddae96b50b4659df",
+        "source_revision":  "b7070a19b89189bf218f442b493f30eddd770efd",
+        "source_release":  "https://github.com/kielpease/BlenderSpline/releases/tag/v1.2.5"
+    },
+    {
+        "id":  "blender_material_browser",
+        "version":  "0.1.13",
+        "url":  "https://github.com/kielpease/BlenderStudioSetup/releases/download/blender-material-browser-v0.1.13/blender_material_browser-0.1.13.zip",
+        "release":  "https://github.com/kielpease/BlenderStudioSetup/releases/tag/blender-material-browser-v0.1.13",
+        "published_at":  "2026-12-31T22:15:37Z",
+        "sha256":  "9106c4d7c30c8082fc46ea3f21b990f411ccadf4b69b8e57aa480615d0cac3c7",
+        "source_revision":  "75a4d99ebc9520230911af3847c90d4955faab77",
+        "source_release":  "https://github.com/kielpease/BlenderMaterialBrowser/releases/tag/v0.1.13"
+    }
+
 ]
