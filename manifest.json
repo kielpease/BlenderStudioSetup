@@ -143,19 +143,19 @@
                    {
                        "id":  "blender_parametric_primitives",
                        "name":  "Parametric Primitives",
-                       "stable_version":  "0.1.23",
+                       "stable_version":  "0.1.26",
                        "blender_compatibility":  {
                                                      "minimum":  "5.2.4",
                                                      "maximum":  null
                                                  },
                        "package":  {
-                                       "filename":  "blender_parametric_primitives-0.1.23.zip",
-                                       "download_url":  "https://github.com/kielpease/BlenderStudioSetup/releases/download/blender-parametric-primitives-v0.1.23/blender_parametric_primitives-0.1.23.zip",
-                                       "sha256":  "64beec01705a7c1d4f339ad30ba91fa4de1123c7735c8b3ebb56c39fc4ec8b66"
+                                       "filename":  "blender_parametric_primitives-0.1.26.zip",
+                                       "download_url":  "https://github.com/kielpease/BlenderStudioSetup/releases/download/blender-parametric-primitives-v0.1.26/blender_parametric_primitives-0.1.26.zip",
+                                       "sha256":  "e7e9212ce2bbef543538f8f0c6158051d549d64419ab8b28aa2c448826329416"
                                    },
                        "source_repository":  "https://github.com/kielpease/BlenderParametricPrimitives",
-                       "source_revision":  "24c70f0188da58922bea0b0139a39bc1e5ecfe83",
-                       "release_date":  "2026-12-21",
+                       "source_revision":  "95448bb0cd797a1139de4535cb2a76ad91d67457",
+                       "release_date":  "2026-12-31",
                        "dependencies":  {
                                             "required":  [
 
@@ -164,13 +164,13 @@
 
                                                          ]
                                         },
-                       "release_notes":  "Adds light-gray mesh defaults, configurable curve colors, Object Color controls, and viewport-only curve stroke weight from 1 to 3 px.",
+                       "release_notes":  "Adds editable Bezier spline conversion for parametric curves, a 1 px default curve weight, and optional per-curve viewport stroke color. Add and Draw preserve Solid viewport color settings.",
                        "known_limitations":  [
 
                                              ],
                        "approval":  {
                                         "owner_approved":  true,
-                                        "manual_testing":  "owner-reported tested and approved stable for this exact staged ZIP on Blender 5.2.5 LTS (5f2fd03c4701); tested on Windows 11; test date not recorded"
+                                        "manual_testing":  "Owner tested and approved the exact 0.1.26 ZIP. Background checks in Blender 5.2.5 LTS covered all three curve shapes, outlines, handles, object transforms, and Edit Mode entry."
                                     }
                    },
                    {

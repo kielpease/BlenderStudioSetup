@@ -82,5 +82,14 @@
   "sha256": "938ae29bf41e153f2026dbcb73784c580037c4fac20de15ae5b5f93fba192c80",
   "source_revision": "31497c1fc219aefb575882b4e22b36bc4555b73b",
   "source_release": "https://github.com/kielpease/RenderViewPRO/releases/tag/v0.0.88"
+},
+{
+  "id": "blender_parametric_primitives",
+  "version": "0.1.26",
+  "url": "https://github.com/kielpease/BlenderStudioSetup/releases/download/blender-parametric-primitives-v0.1.26/blender_parametric_primitives-0.1.26.zip",
+  "release": "https://github.com/kielpease/BlenderStudioSetup/releases/tag/blender-parametric-primitives-v0.1.26",
+  "published_at": "2026-12-31T15:39:25Z",
+  "sha256": "e7e9212ce2bbef543538f8f0c6158051d549d64419ab8b28aa2c448826329416",
+  "source_revision": "95448bb0cd797a1139de4535cb2a76ad91d67457"
 }
 ]
